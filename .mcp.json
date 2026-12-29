@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "automatio": {
+      "type": "http",
+      "url": "https://automatio.ai/api/v1/mcp"
+    }
+  }
+}

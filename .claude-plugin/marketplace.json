@@ -1,0 +1,15 @@
+{
+  "name": "automatio-co",
+  "description": "Automatio's plugin for Claude Code",
+  "owner": {
+    "name": "Automatio",
+    "email": "support@automatio.ai"
+  },
+  "plugins": [
+    {
+      "name": "automatio",
+      "source": "./",
+      "description": "Web research, Reddit, X and YouTube data, a cloud browser and website publishing."
+    }
+  ]
+}

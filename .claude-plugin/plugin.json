@@ -1,0 +1,14 @@
+{
+  "name": "automatio",
+  "version": "1.0.0",
+  "description": "Web research, Reddit, X and YouTube data, a cloud browser and website publishing.",
+  "author": {
+    "name": "Automatio",
+    "email": "support@automatio.ai",
+    "url": "https://automatio.ai"
+  },
+  "homepage": "https://automatio.ai/mcp",
+  "repository": "https://github.com/automatio-co/automatio-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "web-search", "browser", "website-builder"]
+}

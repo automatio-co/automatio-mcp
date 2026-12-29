@@ -1,0 +1,11 @@
+{
+  "name": "automatio-mcp",
+  "version": "1.0.0",
+  "description": "Web research, Reddit, X and YouTube data, a cloud browser and website publishing.",
+  "mcpServers": {
+    "automatio": {
+      "type": "http",
+      "url": "https://automatio.ai/api/v1/mcp"
+    }
+  }
+}
