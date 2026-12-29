@@ -69,6 +69,26 @@ Run **MCP: Add Server** from the Command Palette, or add this to `.vscode/mcp.js
 }
 ```
 
+### Cline
+
+In a terminal:
+
+```bash
+cline mcp add automatio https://automatio.ai/api/v1/mcp --transport http --yes
+```
+
+In the editor extension: **MCP Servers** > **Remote Servers**, name `automatio`, the address above, transport **Streamable HTTP**, then **Add Server**. Or add this to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "automatio": { "type": "streamableHttp", "url": "https://automatio.ai/api/v1/mcp" }
+  }
+}
+```
+
+Then authorize the server in Cline to sign in.
+
 ### Codex
 
 Add this to `~/.codex/config.toml`, then run `codex mcp login automatio`:
