@@ -35,7 +35,7 @@ Then run `/mcp` in a session and sign in. Or install it as a plugin:
 
 ### Claude (web and desktop)
 
-Customize > Connectors > **+ Add** > **Add custom connector**, and enter the address above.
+Customize > Connectors > **+ Add** > **Add custom connector**, and enter the address above. Steps and the tools Claude gets: [Automatio in Claude](docs/claude.md).
 
 ### Gemini CLI
 
@@ -104,7 +104,7 @@ Any app that can add a remote MCP server over Streamable HTTP can use the addres
 
 ## Tools
 
-What you get depends on what you tick when you connect. Claude (web and desktop) and ChatGPT are offered fewer tools than the apps below.
+What you get depends on what you tick when you connect. Claude (web and desktop) and ChatGPT are offered fewer tools than the apps below, and Claude is not offered the cloud browser.
 
 | Tools | What they do |
 |---|---|
