@@ -98,6 +98,25 @@ Add this to `~/.codex/config.toml`, then run `codex mcp login automatio`:
 url = "https://automatio.ai/api/v1/mcp"
 ```
 
+### Agent Foundation (a13n)
+
+In the Service Console, open **Connections → New connection**, choose **Custom Remote MCP**, enter `https://automatio.ai/api/v1/mcp` with **OAuth** authentication, and sign in in your browser.
+
+For Harness UI, save this configuration as `mcp/automatio.yaml`:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-automatio
+name: Automatio
+transport:
+  url: https://automatio.ai/api/v1/mcp
+  oauth:
+    registration: dcr
+```
+
+See the [Agent Foundation Automatio listing](https://a13n.dev/integrations/#automatio) for Console, `service.toml`, and Harness UI snippets.
+
 ### Any other app
 
 Any app that can add a remote MCP server over Streamable HTTP can use the address above. More guides: [automatio.ai/mcp](https://automatio.ai/mcp).
