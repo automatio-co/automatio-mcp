@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.automatio/tools",
+  "title": "Automatio",
+  "description": "Web search, page reading, screenshots, social and video data, and a cloud browser.",
+  "version": "1.0.0",
+  "websiteUrl": "https://automatio.ai/mcp",
+  "icons": [
+    {
+      "src": "https://automatio.ai/icons/icon_512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://automatio.ai/api/v1/mcp"
+    }
+  ]
+}
